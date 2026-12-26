@@ -1,0 +1,20 @@
+{
+  "receipts": 1598,
+  "candidate_recall_for_ml_receipts": 1.0,
+  "tier1_rule": {
+    "receipts": 1168,
+    "accuracy": 0.999
+  },
+  "tier2_ml_all_top1_accuracy": 0.963,
+  "tier2_ml_auto_applied": {
+    "receipts": 369,
+    "precision": 0.986
+  },
+  "overall": {
+    "straight_through_rate": 0.962,
+    "accuracy_of_auto_applied": 0.996,
+    "sent_to_manual_review": 61,
+    "wrongly_auto_applied": 6
+  },
+  "auto_apply_threshold": 0.85
+}
